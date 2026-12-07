@@ -1,0 +1,6 @@
+{
+  "name": "Змейка 3D",
+  "description": "3D-аркада Змейка с режимами Арена 16x16 и Куб 3D 10x10x10, умной камерой и процедурным звуком",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
